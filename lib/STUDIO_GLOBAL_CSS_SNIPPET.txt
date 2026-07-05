@@ -1,0 +1,5 @@
+Optional: add this to app/globals.css if needed.
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+button, input, select, textarea { font: inherit; }
